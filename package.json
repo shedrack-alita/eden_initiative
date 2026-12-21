@@ -1,0 +1,30 @@
+{
+  "name": "eden-initiative",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "build": "node scripts/images.mjs && next build --webpack && node scripts/export.mjs",
+    "check": "tsc --noEmit",
+    "check:live": "node scripts/check-live.mjs",
+    "dev": "node scripts/images.mjs && next dev --webpack"
+  },
+  "dependencies": {
+    "@radix-ui/react-dialog": "^1.1.15",
+    "@tailwindcss/postcss": "^4.1.0",
+    "lucide-react": "^0.560.0",
+    "next": "16.5.1",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "sharp": "0.35.6",
+    "tailwindcss": "^4.1.0"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "typescript": "^5.9.0"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  }
+}

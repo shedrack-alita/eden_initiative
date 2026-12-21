@@ -1,0 +1,11 @@
+node_modules/
+.next/
+out/
+public/optimized/
+.openai/
+.env*
+*.tsbuildinfo
+*.log
+next-env.d.ts
+.DS_Store
+Thumbs.db
