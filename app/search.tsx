@@ -29,7 +29,7 @@ const index = [
   [
     "Trustees and governance",
     "/about/#trustees",
-    "Registration CAC 10048294 leadership board chairman",
+    "Registration CAC 10048294 leadership board",
     "About EDEN",
   ],
   ["Mission and vision", "/about/#mission", "Values history ERA", "About EDEN"],

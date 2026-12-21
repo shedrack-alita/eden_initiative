@@ -60,18 +60,6 @@ function About() {
           trustees oversee its purpose, resources and accountability. Research
           findings must remain independent of donor and commercial interests.
         </p>
-        <div className="cards">
-          {[
-            ["Chairman", "Joshua Olusegun Okegbola"],
-            ["Secretary", "Joshua Kayode Olabiyi"],
-            ["Trustee", "Tolani Iyanuoluwa Oyeniyi"],
-          ].map(([r, n]) => (
-            <div key={r}>
-              <div className="meta">{r}</div>
-              <h3>{n}</h3>
-            </div>
-          ))}
-        </div>
       </section>
     </>
   );
